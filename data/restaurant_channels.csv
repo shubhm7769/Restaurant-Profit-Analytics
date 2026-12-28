@@ -1,0 +1,5 @@
+Channel_ID,Channel_Name,Commission_Pct,Fixed_Platform_Fee,Target_Margin_Pct,Description
+CH-01,Dine-In,0.0,0.0,35.0,In-restaurant table service with full staff support
+CH-02,Takeaway,0.0,0.0,38.0,Customer pickup at restaurant counter
+CH-03,Direct Online,3.0,0.35,28.0,Orders placed directly via restaurant website/app
+CH-04,Online Delivery,24.0,0.75,16.0,Third-party food delivery aggregator platforms
