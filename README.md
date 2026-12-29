@@ -101,6 +101,20 @@ The project includes three CSV files inside the `data/` folder. They load automa
 
 **ML & Downloads:** Trains and compares prediction models, shows profit predictions, and provides CSV/Excel downloads.
 
+## **Dashboard Screenshots**
+
+### 1. Executive Dashboard Overview
+![Dashboard Overview](Screenshot%202026-12-29%20122207.png)
+
+### 2. Business Insights, Restaurant & Channel Summaries
+![Business Insights and Summaries](Screenshot%202026-12-29%20122231.png)
+
+### 3. Machine Learning Model Evaluation
+![ML Model Evaluation](Screenshot%202026-12-29%20122300.png)
+
+### 4. Feature Importance & Future Monthly Profit Forecast
+![Feature Importance and Profit Forecast](Screenshot%202026-12-29%20122325.png)
+
 ## **7. How to Run the Project**
 
 Open the project folder in VS Code or Antigravity. Open the terminal in that folder and run:
@@ -137,46 +151,3 @@ This is the concise README-level project description. Detailed code explanations
 
 
 
-## 📸 Project Screenshots
-
-### 1. Restaurant Analytics Dashboard
-The main dashboard displays important business KPIs, including Net Revenue, Total Cost, Net Profit, and Profit Margin. It also provides restaurant-wise and channel-wise performance comparisons.
-
-![Restaurant Analytics Dashboard](screenshots/dashboard.png)
-
-### 2. Business Insights & Profit Optimization
-This section provides business insights, identifies the best-performing restaurant and sales channel, highlights loss-making orders, and presents restaurant-wise and channel-wise summaries.
-
-![Business Insights](screenshots/business-insights.png)
-
-### 3. Machine Learning Model Performance
-The project compares Linear Regression and Random Forest models using R² Score and Mean Absolute Error (MAE). It also visualizes actual versus predicted profit.
-
-![ML Model Performance](screenshots/ml-model-performance.png)
-
-### 4. Feature Importance & Profit Forecasting
-This section displays the important factors affecting profit and forecasts future monthly profit using the Random Forest model.
-
-![Feature Importance and Forecast](screenshots/forecast-analysis.png)
-
----
-
-## Key Project Features
-
-- Interactive Streamlit dashboard.
-- Restaurant-wise and channel-wise profit analysis.
-- Revenue, cost, profit, and profit margin KPIs.
-- Business insights and profit optimization recommendations.
-- Machine Learning using Linear Regression and Random Forest.
-- Actual vs Predicted Profit visualization.
-- Feature importance analysis.
-- Future monthly profit forecasting.
-- CSV data processing using Pandas.
-
-## Technologies Used
-
-Python | Pandas | NumPy | Streamlit | Plotly | Scikit-learn | Machine Learning
-
-## Project Objective
-
-The objective of this project is to analyse restaurant sales, costs, and multiple sales channels to understand business profitability, identify loss-making areas, and support better business decisions through data analytics and machine learning.
